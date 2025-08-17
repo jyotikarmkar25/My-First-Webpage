@@ -1,0 +1,77 @@
+body {
+    margin:0;
+    height:100vh;
+    background: url('image2.jpg'); 
+    background-size:cover; /*wallpaper on full screen*/
+    font-family:Arial,sans-serif;
+}
+/*Desktoop Icons*/
+.desktop{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, 100px);
+    gap: 30px;
+    padding: 20px;
+    }
+    .icon{
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+        cursor:pointer;
+        width:80px;
+        text-align: center;
+    }
+    .icon img {
+        width:48px;
+        height:48px;
+        margin-bottom:5px;
+    }
+    .icon span {
+        font-size:14px;
+        color:white;
+    }
+    .icon:hover{
+        background:rgba(225,225,225,0.2)
+        border-radius: 6px;
+    }
+
+
+/* Taskbar */
+.taskbar{
+    position:fixed;  /*It will always stay at the bottom */
+    bottom:0;
+    left:0;
+    width:100%;
+    height:45px;
+    background:rgba(0,0,0,0.8);/*Light transparent black*/
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0  15px;
+}
+/*left side (buttons)*/
+.taskbar-left{
+    display:flex;
+    gap:15px;
+}
+.taskbar-left button{
+background:none;
+border:none;
+color:white;
+cursor:pointer;
+padding:5px 12px;
+border-radius:5px;
+font-size:14px;
+}
+.taskbar-left button  hover{
+    background:#444;
+}
+/*right side (time,icons)*/
+.taskbar-right{
+    display:flex;
+    gap:15px;
+    font-size:14px;
+    align-items:center;
+}
+
+
